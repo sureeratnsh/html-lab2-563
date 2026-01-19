@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sureerat's Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <header class="profile-card center-text">
+        <h1>Welcome to Sureerat's Profile</h1>
+        <p> Computer Science | Faculty of Science | SWU</p>
+        <nav class="nav-menu">
+            <a href="#about" class="nav-btn">About</a>
+            <a href="#skills" class="nav-btn">Skills</a>
+            <a href="#contact" class="nav-btn">Contact</a>
+        </nav>
+    </header>
+
+    <div id="about" class="profile-card profile-flex"> 
+        <div class="profile-img-side">
+            <img class="avatar" src="picture/my picture.jpg" alt="Sureerat">
+        </div>
+        <div class="profile-text-side">
+            <h2 class="title-tab">Personal Information</h2>
+            <p><strong>Name:</strong> Sureerat Hongkamnerd</p>
+            <p><strong>Nickname:</strong> Nurse</p>
+            <p><strong>Birthday:</strong> 28 June 2007</p>
+            <p><strong>Student ID:</strong> 68102010563</p>
+            <p><strong>Faculty:</strong> Science</p>
+            <p><strong>University:</strong> Srinakharinwirot University</p>
+        </div>
+    </div>
+
+    <div id="skills" class="profile-card">
+        <h2 class="title-tab">Skills</h2>
+        
+        <div class="skill-group">
+            <h3>Coding Skills</h3>
+            <div class="skill-list">
+                <span class="skill">Python</span>
+                <span class="skill">C</span>
+                <span class="skill">C#</span>
+            </div>
+        </div>
+
+        <div class="skill-group mt-20">
+            <h3>Soft Skills</h3>
+            <div class="skill-list">
+                <span class="skill">Collaboration & Teamwork</span>
+                <span class="skill">Adaptability</span>
+                <span class="skill">Time Management</span>
+            </div>
+        </div>
+
+        <h2 class="title-tab mt-30">Hobbies</h2>
+        <div class="skill-list">
+            <span class="skill hobby">Read Novels</span>
+            <span class="skill hobby">Watch Anime</span>
+            <span class="skill hobby">Listen to Music</span>
+            <span class="skill hobby">Play a Game</span>
+        </div>
+    </div>
+
+    <div id="contact" class="profile-card">
+        <h2 class="title-tab">Contact Channel</h2>
+        <table class="contact-table">
+            <tr><th>📞 Tel</th><td>0896021869</td></tr>
+            <tr><th>📩 Email</th><td><a href="mailto:sureerat.hongkamnerd@g.swu.ac.th" class="contact-link">sureerat.hongkamnerd@g.swu.ac.th</a></td></tr>
+            <tr><th>💬 Line</th><td>n.nurse50</td></tr>
+            <tr><th>📸 IG</th><td><a href="https://www.instagram.com/h_sureerat" target="_blank" class="contact-link">h_sureerat</a></td></tr>
+        </table>
+
+        <h2 class="title-tab mt-30">Send Me a Message</h2>
+        <form class="contact-form">
+            <div class="form-row">
+                <div class="input-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+            </div>
+            
+            <div class="input-group mt-20">
+                <label>Topic</label>
+                <select>
+                    <option value="Question">Question</option>
+                    <option value="Study">Study</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="input-group mt-20">
+                <label>Message</label>
+                <textarea rows="3"></textarea>
+            </div>
+            
+            <button type="submit" class="btn-twilight">Submit</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sureerat Hongkamnerd | CP151 Web Programming Lab</p>
+    </footer>
+</div>
+
+</body>
+</html>
