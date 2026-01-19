@@ -262,23 +262,50 @@ footer {
    Responsive
 */
 @media (max-width: 768px) {
+    body {
+        padding: 20px 10px; 
+    }
+
+    .container {
+        width: 100%; 
+        margin: 0;
+    }
+
+    .profile-card {
+        padding: 25px 15px; 
+        border-radius: 20px;
+        text-align: center; 
+    }
+
     .profile-flex {
-        flex-direction: column;
-        text-align: center;
-        gap: 30px;
+        flex-direction: column; 
+        text-align: center; 
+        gap: 20px;
+    }
+
+    .profile-img-side, .profile-text-side {
+        width: 100%; 
+        flex: none;
+    }
+
+    .avatar {
+        width: 160px; 
+        height: 160px;
+        margin: 0 auto; 
     }
 
     .form-row {
         flex-direction: column;
         gap: 15px;
     }
-
-    .avatar {
-        width: 160px;
-        height: 160px;
+    
+    .contact-table th {
+        width: 40%;
+        padding: 10px;
     }
-
-    .container {
-        width: 95%;
+    
+    .contact-table td {
+        padding: 10px;
+        word-break: break-word; 
     }
 }
